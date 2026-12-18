@@ -5,35 +5,57 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Atlas Electoral · Bolivia</title>
 <meta name="description" content="Explorador interactivo de resultados históricos del Órgano Electoral Plurinacional de Bolivia: mapas, análisis estadístico y tablas." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141413'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23D97757'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231D5D66'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23F9A814'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" />
 <link rel="stylesheet" href="vendor/leaflet.css" />
 <link rel="stylesheet" href="vendor/maplibre-gl.css" />
-<link rel="stylesheet" href="style.css?v=6" />
+<link rel="stylesheet" href="style.css?v=7" />
 </head>
 <body data-tema="dia">
   <header id="nav-top">
     <div class="nav-marca">
       <svg class="marca-icono" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <rect x="2" y="2" width="20" height="20" rx="6" fill="currentColor" fill-opacity="0.08" stroke="currentColor" stroke-opacity="0.16" stroke-width="1.2"/>
-        <path d="M12 6.2L17.2 16.8H14.5L13.4 14.3H10.6L9.5 16.8H6.8L12 6.2ZM12 10.3L11.2 12.2H12.8L12 10.3Z" fill="var(--accent)"/>
+        <rect x="2" y="2" width="20" height="20" rx="5" fill="#1D5D66"/>
+        <path d="M12 5.8L17.4 16.8H14.6L13.5 14.3H10.5L9.4 16.8H6.6L12 5.8ZM12 9.9L11.1 12.1H12.9L12 9.9Z" fill="#FAF7F1"/>
+        <circle cx="17.8" cy="6.2" r="2.1" fill="#F9A814"/>
       </svg>
       <div class="nav-titulo">Atlas Electoral <span>Bolivia</span></div>
     </div>
 
     <nav class="nav-tabs" role="tablist" aria-label="Vistas principales">
-      <button type="button" class="nav-tab activo" data-vista="mapa" role="tab" aria-selected="true">Mapa</button>
-      <button type="button" class="nav-tab" data-vista="analisis" role="tab" aria-selected="false">Análisis</button>
-      <button type="button" class="nav-tab" data-vista="datos" role="tab" aria-selected="false">Datos</button>
+      <button type="button" class="nav-tab activo" data-vista="mapa" role="tab" aria-selected="true">
+        <svg class="nav-tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
+          <line x1="9" y1="3" x2="9" y2="18"/>
+          <line x1="15" y1="6" x2="15" y2="21"/>
+        </svg>
+        <span>Mapa</span>
+      </button>
+      <button type="button" class="nav-tab" data-vista="analisis" role="tab" aria-selected="false">
+        <svg class="nav-tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 3v18h18"/>
+          <path d="m19 9-5 5-4-4-3 3"/>
+        </svg>
+        <span>Análisis</span>
+      </button>
+      <button type="button" class="nav-tab" data-vista="datos" role="tab" aria-selected="false">
+        <svg class="nav-tab-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="2"/>
+          <line x1="3" y1="9" x2="21" y2="9"/>
+          <line x1="3" y1="15" x2="21" y2="15"/>
+          <line x1="9" y1="3" x2="9" y2="21"/>
+        </svg>
+        <span>Datos</span>
+      </button>
     </nav>
 
     <button type="button" id="btn-tema" title="Cambiar a modo oscuro" aria-label="Cambiar tema">
-      <svg class="icono-tema icono-luna" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg class="icono-tema icono-luna" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
       </svg>
-      <svg class="icono-tema icono-sol" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg class="icono-tema icono-sol" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <circle cx="12" cy="12" r="4"/>
         <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
       </svg>
@@ -41,97 +63,208 @@
     </button>
   </header>
 
+  <!-- ==================== VISTA MAPA ==================== -->
   <div id="vista-mapa" class="vista">
-    <aside id="sidebar">
-      <div class="sidebar-cabecera">
-        <p class="eyebrow" id="mapa-eyebrow">Elección General</p>
-        <h1 id="titulo-mapa">Resultados electorales</h1>
-      </div>
-
-      <div class="grupo-controles">
-        <div class="campo">
-          <label for="sel-agrupacion">Tipo de elección</label>
-          <select id="sel-agrupacion"></select>
+    <aside id="sidebar" class="filter-rail" aria-label="Filtros del mapa electoral">
+      <div class="rail-grupo">
+        <div class="rail-item" data-color="teal" data-rail-select="sel-agrupacion" data-rail-titulo="Tipo de elección">
+          <select id="sel-agrupacion" class="rail-select-nativo" aria-label="Tipo de elección"></select>
+          <button type="button" class="rail-trigger" aria-label="Tipo de elección" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 12 2 2 4-4"/>
+              <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z"/>
+              <path d="M22 19H2"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Tipo de elección"></div>
         </div>
 
-        <div class="campo">
-          <label for="sel-proceso">Proceso</label>
-          <select id="sel-proceso"></select>
+        <div class="rail-item" data-color="rojo" data-rail-select="sel-proceso" data-rail-titulo="Proceso">
+          <select id="sel-proceso" class="rail-select-nativo" aria-label="Proceso"></select>
+          <button type="button" class="rail-trigger" aria-label="Proceso electoral" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Proceso"></div>
         </div>
 
-        <div class="campo">
-          <label for="sel-subproceso">Elección</label>
-          <select id="sel-subproceso"></select>
+        <div class="rail-item" data-color="oro" data-rail-select="sel-subproceso" data-rail-titulo="Elección">
+          <select id="sel-subproceso" class="rail-select-nativo" aria-label="Elección"></select>
+          <button type="button" class="rail-trigger" aria-label="Elección o candidatura" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="6"/>
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Elección"></div>
         </div>
 
-        <div class="campo">
-          <label for="sel-nivel">Nivel geográfico</label>
-          <select id="sel-nivel"></select>
+        <div class="rail-item" data-color="verde" data-rail-select="sel-nivel" data-rail-titulo="Nivel geográfico">
+          <select id="sel-nivel" class="rail-select-nativo" aria-label="Nivel geográfico"></select>
+          <button type="button" class="rail-trigger" aria-label="Nivel geográfico" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+              <polyline points="2 17 12 22 22 17"/>
+              <polyline points="2 12 12 17 22 12"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Nivel geográfico"></div>
         </div>
 
-        <div class="campo" id="campo-buscar-recinto">
-          <label for="buscar-recinto">Buscar recinto</label>
-          <div class="input-busqueda">
-            <svg class="busqueda-icono" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-            <input id="buscar-recinto" type="search" placeholder="Nombre, municipio o código…" autocomplete="off" />
+        <div class="rail-item" id="campo-buscar-recinto" data-color="azul" data-rail-custom="buscar-recinto">
+          <button type="button" class="rail-trigger" aria-label="Buscar recinto" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.3-4.3"/>
+            </svg>
+          </button>
+          <div class="rail-flyout flyout-ancho" role="region" aria-label="Buscar recinto">
+            <div class="rail-flyout-head">
+              <p class="rail-flyout-titulo">Buscar recinto</p>
+            </div>
+            <div class="campo">
+              <div class="input-busqueda">
+                <svg class="busqueda-icono" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input id="buscar-recinto" type="search" placeholder="Nombre, municipio o código…" autocomplete="off" />
+              </div>
+              <div id="resultados-busqueda" role="listbox" aria-label="Recintos encontrados"></div>
+            </div>
           </div>
-          <div id="resultados-busqueda" role="listbox" aria-label="Recintos encontrados"></div>
         </div>
       </div>
 
-      <section id="ficha" aria-live="polite">
-        <p class="hint">Seleccioná un departamento, municipio o recinto en el mapa para explorar sus resultados.</p>
-      </section>
+      <div class="rail-spacer"></div>
+      <div class="rail-separador"></div>
+
+      <div class="rail-grupo">
+        <div class="rail-item" id="rail-item-ficha" data-color="teal" data-rail-custom="ficha">
+          <button type="button" class="rail-trigger" aria-label="Ficha de resultados" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+              <polyline points="10 9 9 9 8 9"/>
+            </svg>
+            <span class="rail-badge-dot" aria-hidden="true"></span>
+          </button>
+          <div class="rail-flyout flyout-ancho alinear-abajo" role="region" aria-label="Ficha de resultados">
+            <div class="rail-flyout-head">
+              <p class="rail-flyout-titulo">Ficha de resultados</p>
+            </div>
+            <section id="ficha" aria-live="polite">
+              <p class="hint">Seleccioná un departamento, municipio o recinto en el mapa para explorar sus resultados.</p>
+            </section>
+          </div>
+        </div>
+      </div>
     </aside>
 
     <main id="main-mapa">
       <div id="mapa-progreso" class="barra-progreso oculto" aria-hidden="true"></div>
+      <div class="mapa-contexto-flotante">
+        <p class="eyebrow" id="mapa-eyebrow">Elección General</p>
+        <h1 id="titulo-mapa">Resultados electorales</h1>
+      </div>
       <div id="mapa"></div>
       <div id="leyenda" aria-label="Leyenda del mapa"></div>
     </main>
   </div>
 
+  <!-- ==================== VISTA ANÁLISIS ==================== -->
   <div id="vista-analisis" class="vista oculto">
-    <aside id="sidebar-analisis">
-      <div class="sidebar-cabecera">
-        <p class="eyebrow">Laboratorio estadístico</p>
-        <h2 class="sidebar-titulo">Parámetros</h2>
-      </div>
-
-      <div class="grupo-controles">
-        <div class="campo">
-          <label for="an-agrupacion">Tipo de elección</label>
-          <select id="an-agrupacion"></select>
+    <aside id="sidebar-analisis" class="filter-rail" aria-label="Parámetros del laboratorio estadístico">
+      <div class="rail-grupo">
+        <div class="rail-item" data-color="teal" data-rail-select="an-agrupacion" data-rail-titulo="Tipo de elección">
+          <select id="an-agrupacion" class="rail-select-nativo" aria-label="Tipo de elección"></select>
+          <button type="button" class="rail-trigger" aria-label="Tipo de elección" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 12 2 2 4-4"/>
+              <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z"/>
+              <path d="M22 19H2"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Tipo de elección"></div>
         </div>
 
-        <div class="campo">
-          <label for="an-proceso">Proceso</label>
-          <select id="an-proceso"></select>
+        <div class="rail-item" data-color="rojo" data-rail-select="an-proceso" data-rail-titulo="Proceso">
+          <select id="an-proceso" class="rail-select-nativo" aria-label="Proceso"></select>
+          <button type="button" class="rail-trigger" aria-label="Proceso electoral" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Proceso"></div>
         </div>
 
-        <div class="campo">
-          <label for="an-subproceso">Elección</label>
-          <select id="an-subproceso"></select>
+        <div class="rail-item" data-color="oro" data-rail-select="an-subproceso" data-rail-titulo="Elección">
+          <select id="an-subproceso" class="rail-select-nativo" aria-label="Elección"></select>
+          <button type="button" class="rail-trigger" aria-label="Elección o candidatura" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="6"/>
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Elección"></div>
         </div>
 
-        <div class="campo">
-          <label for="an-region-nivel">Espacio a analizar</label>
-          <select id="an-region-nivel">
+        <div class="rail-item" data-color="verde" data-rail-select="an-region-nivel" data-rail-titulo="Espacio a analizar">
+          <select id="an-region-nivel" class="rail-select-nativo" aria-label="Espacio a analizar">
             <option value="pais">Todo el país</option>
             <option value="departamento">Un departamento</option>
             <option value="municipio">Un municipio</option>
           </select>
+          <button type="button" class="rail-trigger" aria-label="Espacio a analizar" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Espacio a analizar"></div>
         </div>
 
-        <div class="campo oculto" id="an-region-campo">
-          <label for="an-region" id="an-region-label">Cuál</label>
-          <select id="an-region"></select>
+        <div class="rail-item oculto" id="an-region-campo" data-color="azul" data-rail-select="an-region" data-rail-titulo-el="an-region-label" data-rail-titulo="Región">
+          <span id="an-region-label" class="rail-select-nativo">Cuál</span>
+          <select id="an-region" class="rail-select-nativo" aria-label="Región específica"></select>
+          <button type="button" class="rail-trigger" aria-label="Seleccionar región" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Región específica"></div>
         </div>
       </div>
 
-      <div class="an-meta-card" id="an-info-wrap">
-        <p class="an-meta-etiqueta">Muestra activa</p>
-        <p class="an-meta-texto" id="an-info">Elegí un análisis para comenzar.</p>
+      <div class="rail-spacer"></div>
+      <div class="rail-separador"></div>
+
+      <div class="rail-grupo">
+        <div class="rail-item" data-color="teal" data-rail-custom="muestra-activa">
+          <button type="button" class="rail-trigger" aria-label="Muestra activa" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="12" y1="16" x2="12" y2="12"/>
+              <line x1="12" y1="8" x2="12.01" y2="8"/>
+            </svg>
+          </button>
+          <div class="rail-flyout alinear-abajo" role="region" aria-label="Muestra activa">
+            <div class="rail-flyout-head">
+              <p class="rail-flyout-titulo">Muestra activa</p>
+            </div>
+            <div class="an-meta-card" id="an-info-wrap">
+              <p class="an-meta-texto" id="an-info">Elegí un análisis para comenzar.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </aside>
 
@@ -188,55 +321,89 @@
     </main>
   </div>
 
+  <!-- ==================== VISTA DATOS ==================== -->
   <div id="vista-datos" class="vista oculto">
-    <aside id="sidebar-datos">
-      <div class="sidebar-cabecera">
-        <p class="eyebrow">Tablas y agregaciones</p>
-        <h2 class="sidebar-titulo">Consulta directa</h2>
-      </div>
-
-      <div class="grupo-controles">
-        <div class="campo">
-          <label for="dt-agrupacion">Tipo de elección</label>
-          <select id="dt-agrupacion"></select>
+    <aside id="sidebar-datos" class="filter-rail" aria-label="Filtros de consulta de datos">
+      <div class="rail-grupo">
+        <div class="rail-item" data-color="teal" data-rail-select="dt-agrupacion" data-rail-titulo="Tipo de elección">
+          <select id="dt-agrupacion" class="rail-select-nativo" aria-label="Tipo de elección"></select>
+          <button type="button" class="rail-trigger" aria-label="Tipo de elección" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 12 2 2 4-4"/>
+              <path d="M5 7c0-1.1.9-2 2-2h10a2 2 0 0 1 2 2v12H5V7Z"/>
+              <path d="M22 19H2"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Tipo de elección"></div>
         </div>
 
-        <div class="campo">
-          <label for="dt-proceso">Proceso</label>
-          <select id="dt-proceso"></select>
+        <div class="rail-item" data-color="rojo" data-rail-select="dt-proceso" data-rail-titulo="Proceso">
+          <select id="dt-proceso" class="rail-select-nativo" aria-label="Proceso"></select>
+          <button type="button" class="rail-trigger" aria-label="Proceso electoral" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Proceso"></div>
         </div>
 
-        <div class="campo">
-          <label for="dt-subproceso">Elección</label>
-          <select id="dt-subproceso"></select>
+        <div class="rail-item" data-color="oro" data-rail-select="dt-subproceso" data-rail-titulo="Elección">
+          <select id="dt-subproceso" class="rail-select-nativo" aria-label="Elección"></select>
+          <button type="button" class="rail-trigger" aria-label="Elección o candidatura" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="6"/>
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Elección"></div>
         </div>
 
-        <div class="campo">
-          <label for="dt-nivel">Nivel geográfico</label>
-          <select id="dt-nivel"></select>
+        <div class="rail-item" data-color="verde" data-rail-select="dt-nivel" data-rail-titulo="Nivel geográfico">
+          <select id="dt-nivel" class="rail-select-nativo" aria-label="Nivel geográfico"></select>
+          <button type="button" class="rail-trigger" aria-label="Nivel geográfico" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+              <polyline points="2 17 12 22 22 17"/>
+              <polyline points="2 12 12 17 22 12"/>
+            </svg>
+          </button>
+          <div class="rail-flyout" role="region" aria-label="Nivel geográfico"></div>
         </div>
-      </div>
 
-      <div id="dt-modo-toggle" class="modo-toggle" role="group" aria-label="Modo de consulta">
-        <button type="button" class="modo-btn activo" data-modo="unidad">Unidad</button>
-        <button type="button" class="modo-btn" data-modo="region">Región</button>
-      </div>
-
-      <div id="dt-panel-unidad">
-        <div class="campo">
-          <label for="dt-buscar">Buscar unidad</label>
-          <div class="input-busqueda">
-            <svg class="busqueda-icono" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-            <input id="dt-buscar" type="search" placeholder="Nombre o código…" autocomplete="off" />
+        <div class="rail-item" data-color="azul" data-rail-custom="dt-consulta">
+          <button type="button" class="rail-trigger" aria-label="Buscar unidad o región" aria-haspopup="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.3-4.3"/>
+            </svg>
+          </button>
+          <div class="rail-flyout flyout-ancho" role="region" aria-label="Consulta por unidad o región">
+            <div class="rail-flyout-head">
+              <p class="rail-flyout-titulo">Unidad o región</p>
+            </div>
+            <div id="dt-modo-toggle" class="modo-toggle" role="group" aria-label="Modo de consulta" style="margin-bottom:10px;">
+              <button type="button" class="modo-btn activo" data-modo="unidad">Unidad</button>
+              <button type="button" class="modo-btn" data-modo="region">Región</button>
+            </div>
+            <div id="dt-panel-unidad">
+              <div class="campo">
+                <div class="input-busqueda">
+                  <svg class="busqueda-icono" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                  <input id="dt-buscar" type="search" placeholder="Nombre o código…" autocomplete="off" />
+                </div>
+              </div>
+              <div id="dt-resultados" role="listbox" aria-label="Unidades encontradas"></div>
+            </div>
+            <div id="dt-panel-region" class="oculto">
+              <div class="campo">
+                <label for="dt-geografia">Agrupar dentro de</label>
+                <select id="dt-geografia"></select>
+              </div>
+            </div>
           </div>
-        </div>
-        <div id="dt-resultados" role="listbox" aria-label="Unidades encontradas"></div>
-      </div>
-
-      <div id="dt-panel-region" class="oculto">
-        <div class="campo">
-          <label for="dt-geografia">Agrupar dentro de</label>
-          <select id="dt-geografia"></select>
         </div>
       </div>
     </aside>
@@ -265,10 +432,11 @@
   <script defer src="vendor/maplibre-gl.js"></script>
   <script defer src="vendor/leaflet-maplibre-gl.js"></script>
   <script defer src="vendor/reader.js"></script>
-  <script defer src="base.js?v=6"></script>
-  <script defer src="graficos.js?v=6"></script>
-  <script defer src="app.js?v=6"></script>
-  <script defer src="analisis.js?v=6"></script>
-  <script defer src="datos.js?v=6"></script>
+  <script defer src="base.js?v=7"></script>
+  <script defer src="filtros-rail.js?v=7"></script>
+  <script defer src="graficos.js?v=7"></script>
+  <script defer src="app.js?v=7"></script>
+  <script defer src="analisis.js?v=7"></script>
+  <script defer src="datos.js?v=7"></script>
 </body>
 </html>
