@@ -33,10 +33,14 @@ El exportador verifica recuentos y sumas por partición contra DuckDB antes de e
 
 ## Registro del 18 de diciembre de 2026
 
-Se incorporó un fondo de calles para localizar recintos, tomando como referencias el [Atlas Urbano](https://mauforonda.github.io/atlasurbano/) y el [mapa de recintos de 2025](https://datosbolivia.github.io/elecciones2025/) de Mauricio Foronda. Al acercarse, los polígonos se vuelven translúcidos y los puntos aumentan de tamaño. Los filtros conservan la zona visible. El botón de inicio recupera la vista nacional. En Chrome se comprobó la búsqueda de Don Bosco en Pampahasi, el detalle urbano, el cambio a municipios y la carga alternativa al bloquear OpenFreeMap.
+Se incorporó un fondo de calles de OpenFreeMap para localizar recintos, con OpenStreetMap como respaldo. Al acercarse, los polígonos se vuelven translúcidos y los puntos aumentan de tamaño. Los filtros conservan la zona visible. El botón de inicio recupera la vista nacional. En Chrome se comprobó la búsqueda de Don Bosco en Pampahasi, el detalle urbano, el cambio a municipios y la carga alternativa al bloquear OpenFreeMap.
 
 ## Registro del 17 de diciembre de 2026
 
 La interfaz abre las Elecciones Generales de 2025 en modo claro. El mapa incluye nombres departamentales y controles para cambiar la escala y volver al encuadre nacional. La navegación, las fichas, las tablas y los gráficos comparten una presentación editorial en modo claro y oscuro.
 
 Se sustituyó el fondo remoto que mostraba avisos de clave por cartografía local. Se corrigieron las fichas sin datos, los cambios rápidos de filtros, la búsqueda con tildes y la adaptación a pantallas angostas. Se probaron en Chrome el mapa, la selección de recintos, las tres vistas estadísticas, la consulta por unidad y la agregación regional.
+
+## Agradecimientos
+
+Este proyecto se inspiró en el trabajo de Mauricio Foronda, especialista en programación.
