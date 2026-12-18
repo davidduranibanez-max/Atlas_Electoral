@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Explorador Electoral Bolivia</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="vendor/leaflet.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body data-tema="noche">
+  <nav id="nav-top">
+    <div class="nav-titulo">Atlas Electoral <span>Explorador</span></div>
+    <button class="nav-tab activo" data-vista="mapa">Mapa</button>
+    <button class="nav-tab" data-vista="analisis">Análisis</button>
+    <button class="nav-tab" data-vista="datos">Datos</button>
+    <button id="btn-tema" title="Cambiar a modo día">🌙 Noche</button>
+  </nav>
+
+  <div id="vista-mapa" class="vista">
+    <aside id="sidebar">
+      <label for="sel-agrupacion">Tipo de elección</label>
+      <select id="sel-agrupacion"></select>
+
+      <label for="sel-proceso">Proceso</label>
+      <select id="sel-proceso"></select>
+
+      <label for="sel-subproceso">Elección</label>
+      <select id="sel-subproceso"></select>
+
+      <label for="sel-nivel">Nivel geográfico</label>
+      <select id="sel-nivel"></select>
+
+      <label for="buscar-recinto">Buscar recinto</label>
+      <input id="buscar-recinto" type="text" placeholder="Nombre o código del recinto…" autocomplete="off" />
+      <div id="resultados-busqueda"></div>
+
+      <div id="leyenda"></div>
+
+      <div id="ficha">
+        <p class="hint">Hacé click en un departamento, municipio o recinto del mapa.</p>
+      </div>
+    </aside>
+
+    <main>
+      <div id="mapa"></div>
+      
+    </main>
+  </div>
+
+  <div id="vista-analisis" class="vista oculto">
+    <aside id="sidebar-analisis">
+      <label for="an-agrupacion">Tipo de elección</label>
+      <select id="an-agrupacion"></select>
+
+      <label for="an-proceso">Proceso</label>
+      <select id="an-proceso"></select>
+
+      <label for="an-subproceso">Elección</label>
+      <select id="an-subproceso"></select>
+
+      <label for="an-region-nivel">Espacio a analizar</label>
+      <select id="an-region-nivel">
+        <option value="pais">Todo el país</option>
+        <option value="departamento">Un departamento</option>
+        <option value="municipio">Un municipio</option>
+      </select>
+
+      <label for="an-region" id="an-region-label">Cuál</label>
+      <select id="an-region"></select>
+
+      <p class="hint" id="an-info"></p>
+    </aside>
+
+    <main id="main-analisis">
+      <h2>Análisis estadístico</h2>
+      <p class="hint">Elegí la región (el espacio) y, más abajo, con qué unidad correlacionar dentro de ella.</p>
+
+      <div id="an-tipos" class="an-tipos">
+        <button class="an-tipo-card activo" data-tipo="correlacion">
+          <strong>Correlación</strong>
+          <span>Qué partidos suben y bajan juntos entre unidades</span>
+        </button>
+        <button class="an-tipo-card" data-tipo="desviacion">
+          <strong>Desviación típica</strong>
+          <span>Qué tan concentrado está el voto de cada partido</span>
+        </button>
+        <button class="an-tipo-card" data-tipo="distribucion">
+          <strong>Distribución</strong>
+          <span>Curva del voto de cada partido, ordenado de mayor a menor</span>
+        </button>
+      </div>
+
+      <div id="an-metodo-toggle" class="modo-toggle an-metodo-toggle">
+        <button class="modo-btn activo" data-metodo="pearson">Pearson</button>
+        <button class="modo-btn" data-metodo="spearman">Spearman</button>
+      </div>
+
+      <p class="hint" id="an-descripcion"></p>
+
+      <div id="an-contenido"></div>
+
+      <p class="hint">Unidad de análisis</p>
+      <div class="an-fila-toggles">
+        <div id="an-unidad-toggle" class="modo-toggle an-unidad-toggle">
+          <button class="modo-btn activo" data-unidad="recinto">Recinto (%)</button>
+          <button class="modo-btn" data-unidad="municipio">Municipio (%)</button>
+          <button class="modo-btn" data-unidad="mesa">Mesas (votos totales)</button>
+          <button class="modo-btn" data-unidad="departamento">Departamento (%)</button>
+        </div>
+        <div id="an-base-toggle" class="modo-toggle an-base-toggle">
+          <button class="modo-btn activo" data-base="validos">% Válidos</button>
+          <button class="modo-btn" data-base="emitidos">% Emitidos</button>
+        </div>
+      </div>
+      <p class="hint" id="an-unidad-nota"></p>
+    </main>
+  </div>
+
+  <div id="vista-datos" class="vista oculto">
+    <aside id="sidebar-datos">
+      <label for="dt-agrupacion">Tipo de elección</label>
+      <select id="dt-agrupacion"></select>
+
+      <label for="dt-proceso">Proceso</label>
+      <select id="dt-proceso"></select>
+
+      <label for="dt-subproceso">Elección</label>
+      <select id="dt-subproceso"></select>
+
+      <label for="dt-nivel">Nivel geográfico</label>
+      <select id="dt-nivel"></select>
+
+      <div id="dt-modo-toggle" class="modo-toggle">
+        <button class="modo-btn activo" data-modo="unidad">Unidad</button>
+        <button class="modo-btn" data-modo="region">Región</button>
+      </div>
+
+      <div id="dt-panel-unidad">
+        <label for="dt-buscar">Buscar unidad</label>
+        <input id="dt-buscar" type="text" placeholder="Nombre..." autocomplete="off" />
+        <div id="dt-resultados"></div>
+      </div>
+
+      <div id="dt-panel-region" class="oculto">
+        <label for="dt-geografia">Dentro de</label>
+        <select id="dt-geografia"></select>
+      </div>
+    </aside>
+
+    <main id="main-datos">
+      <h2 id="dt-titulo">Explorador de Datos</h2>
+      <p class="hint" id="dt-subtitulo">Elegí una unidad o una región para ver cuánto sacó cada partido.</p>
+      <div id="dt-resumen"></div>
+      <div id="dt-tabla"></div>
+    </main>
+  </div>
+
+  <script src="vendor/leaflet.js"></script>
+  <script src="vendor/reader.js"></script>
+  <script src="base.js"></script>
+  <script src="app.js"></script>
+  <script src="analisis.js"></script>
+  <script src="datos.js"></script>
+</body>
+</html>

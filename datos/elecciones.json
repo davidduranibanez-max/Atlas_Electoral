@@ -1,0 +1,1705 @@
+[
+  {
+    "id_sub_proceso": 105,
+    "nombre": "REFERENDO AIOC 2019",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos AIOC",
+    "fecha": null,
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 106,
+    "nombre": "REFERENDO DE CARTAS ORGÁNICAS MUNICIPALES 2019",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Cartas Orgánicas Municipales",
+    "fecha": null,
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 57,
+    "nombre": "ELECCIONES GENERALES 1997",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 1997",
+    "fecha": "01/06/1997",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 60,
+    "nombre": "ELECCIÓN DE DIPUTADOS UNINOMINALES 1997",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 1997",
+    "fecha": "01/06/1997",
+    "niveles": [
+      "circunscripcion"
+    ]
+  },
+  {
+    "id_sub_proceso": 52,
+    "nombre": "ELECCIONES GENERALES 1979",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 1979",
+    "fecha": "01/07/1979",
+    "niveles": [
+      "departamento"
+    ]
+  },
+  {
+    "id_sub_proceso": 64,
+    "nombre": "ELECCIONES MUNICIPALES 1991",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 1991",
+    "fecha": "01/12/1991",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 49,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS CONSTITUYENTES PLURINOMINALES 2006",
+    "agrupacion": "Eleccion Consituyent",
+    "proceso": "Elección de Asambleístas Constituyentes 2006",
+    "fecha": "02/07/2006",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 50,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS CONSTITUYENTES UNINOMINALES 2006",
+    "agrupacion": "Eleccion Consituyent",
+    "proceso": "Elección de Asambleístas Constituyentes 2006",
+    "fecha": "02/07/2006",
+    "niveles": [
+      "circunscripcion"
+    ]
+  },
+  {
+    "id_sub_proceso": 68,
+    "nombre": "REFERENDUM AUTONOMIAS DEPARTAMENTAL 2006",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos Departamentales",
+    "fecha": "02/07/2006",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 14,
+    "nombre": "SEGUNDA VUELTA DE ELECCIÓN DE GOBERNADORES 2015",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2015",
+    "fecha": "03/05/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 72,
+    "nombre": "ELECCIONES MUNICIPALES 1989",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 1989",
+    "fecha": "03/12/1989",
+    "niveles": [
+      "departamento",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 66,
+    "nombre": "ELECCIONES MUNICIPALES 1995",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 1995",
+    "fecha": "03/12/1995",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 87,
+    "nombre": "ELECCIÓN DE CONSEJERAS Y CONSEJEROS DEL CONSEJO DE LA MAGISTRATURA 2017",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2017",
+    "fecha": "03/12/2017",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 86,
+    "nombre": "ELECCIÓN DE MAGISTRADAS Y MAGISTRADOS DEL TRIBUNAL AGROAMBIENTAL 2017",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2017",
+    "fecha": "03/12/2017",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 88,
+    "nombre": "ELECCIÓN DE MAGISTRADAS Y MAGISTRADOS DEL TRIBUNAL CONSTITUCIONAL PLURINACIONAL 2017",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2017",
+    "fecha": "03/12/2017",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 89,
+    "nombre": "ELECCIÓN DE MAGISTRADOS DEL TRIBUNAL SUPREMO DE JUSTICIA 2017",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2017",
+    "fecha": "03/12/2017",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 25,
+    "nombre": "ELECCIÓN DE ALCALDES 2010",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2010",
+    "fecha": "04/04/2010",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 4,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS DEPARTAMENTALES POR POBLACIÓN 2010",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2010",
+    "fecha": "04/04/2010",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 5,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS DEPARTAMENTALES POR TERRITORIO 2010",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2010",
+    "fecha": "04/04/2010",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 26,
+    "nombre": "ELECCIÓN DE CONCEJALES 2010",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2010",
+    "fecha": "04/04/2010",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 8,
+    "nombre": "ELECCIÓN DE CORREGIDORES EN EL BENI 2010",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2010",
+    "fecha": "04/04/2010",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 10,
+    "nombre": "ELECCIÓN DE EJECUTIVOS SECCIONALES DE DESARROLLO EN TARIJA 2010",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2010",
+    "fecha": "04/04/2010",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 12,
+    "nombre": "ELECCIÓN DE GOBERNADORES 2010",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2010",
+    "fecha": "04/04/2010",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 15,
+    "nombre": "ELECCIÓN DE SUBGOBERNADORES EN EL BENI 2010",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2010",
+    "fecha": "04/04/2010",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 126,
+    "nombre": "ELECCIÓN EXTRAORDINARIA DE ALCALDE DE LOS GOBIERNOS AUTÓNOMOS MUNICIPALES DE LA GUARDIA Y SAN JAVIER 2022",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2022",
+    "fecha": "04/09/2022",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 124,
+    "nombre": "REFERENDO DE APROBACIÓN DE CONVERSIÓN EN AUTONOMÍA INDÍGENA ORIGINARIO CAMPESINA (AIOC) DEL MUNICIPIO DE LAGUNILLAS 2022",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos AIOC",
+    "fecha": "04/09/2022",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 125,
+    "nombre": "REFERENDO DE APROBACIÓN DE LA CARTA ORGÁNICA DEL GOBIERNO AUTÓNOMO MUNICIPAL DE SAN IGNACIO DE VELASCO 2022",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Cartas Orgánicas Municipales",
+    "fecha": "04/09/2022",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 65,
+    "nombre": "ELECCIONES MUNICIPALES 1993",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 1993",
+    "fecha": "05/12/1993",
+    "niveles": [
+      "departamento",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 1,
+    "nombre": "ELECCIONES MUNICIPALES 1999",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 1999",
+    "fecha": "05/12/1999",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 67,
+    "nombre": "ELECCIONES MUNICIPALES 2004",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2004",
+    "fecha": "05/12/2004",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 56,
+    "nombre": "ELECCIONES GENERALES 1993",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 1993",
+    "fecha": "06/06/1993",
+    "niveles": [
+      "departamento",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 71,
+    "nombre": "ELECCIONES MUNICIPALES 1987",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 1987",
+    "fecha": "06/12/1987",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 82,
+    "nombre": "ELECCIONES GENERALES 2009",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2009",
+    "fecha": "06/12/2009",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 84,
+    "nombre": "ELECCIONES GENERALES 2009 EXTERIOR",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2009",
+    "fecha": "06/12/2009",
+    "niveles": [
+      "mesa",
+      "pais",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 59,
+    "nombre": "ELECCIÓN DE DIPUTADOS EN CIRCUNSCRIPCIONES ESPECIALES",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2009",
+    "fecha": "06/12/2009",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 61,
+    "nombre": "ELECCIÓN DE DIPUTADOS UNINOMINALES 2009",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2009",
+    "fecha": "06/12/2009",
+    "niveles": [
+      "circunscripcion"
+    ]
+  },
+  {
+    "id_sub_proceso": 41,
+    "nombre": "REFERENDUM AUTONOMIAS ORIGINARIO CAMPESINAS 2009",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos AIOC",
+    "fecha": "06/12/2009",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 42,
+    "nombre": "REFERENDUM DEPARTAMENTAL 2009",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos Departamentales",
+    "fecha": "06/12/2009",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 34,
+    "nombre": "REFERÉNDUM SOBRE AUTONOMÍA REGIONAL DE LA PROVINCIA GRAN CHACO 2009",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos Departamentales",
+    "fecha": "06/12/2009",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 120,
+    "nombre": "ELECCIÓN DE ALCALDES 2021",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 112,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS POR POBLACIÓN 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 113,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS POR TERRITORIO 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 116,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS REGIONALES POR POBLACIÓN 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 117,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS REGIONALES POR TERRITORIO 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 121,
+    "nombre": "ELECCIÓN DE CONCEJALES 2021",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 115,
+    "nombre": "ELECCIÓN DE CORREGIDORES EN EL BENI 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 119,
+    "nombre": "ELECCIÓN DE EJECUTIVO REGIONAL EN EL GRAN CHACO 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 118,
+    "nombre": "ELECCIÓN DE EJECUTIVOS DE DESARROLLO EN EL GRAN CHACO 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 111,
+    "nombre": "ELECCIÓN DE GOBERNADORES 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 114,
+    "nombre": "ELECCIÓN DE SUBGOBERNADORES EN EL BENI 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "07/03/2021",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 55,
+    "nombre": "ELECCIONES GENERALES 1989",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 1989",
+    "fecha": "07/05/1989",
+    "niveles": [
+      "departamento",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 40,
+    "nombre": "REFERENDO ACCESO AIOC 2017",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos AIOC",
+    "fecha": "09/07/2017",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 46,
+    "nombre": "REFERENDO AIOC 2017",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos AIOC",
+    "fecha": "09/07/2017",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 37,
+    "nombre": "REFERENDO DE CARTAS ORGÁNICAS MUNICIPALES 2017",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Cartas Orgánicas Municipales",
+    "fecha": "09/07/2017",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 73,
+    "nombre": "REFERÉNDUM REVOCATORIO DE MANDATO POPULAR - PREFECTO 2008",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Revocatoria",
+    "fecha": "10/08/2008",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 2,
+    "nombre": "REFERÉNDUM REVOCATORIO DE MANDATO POPULAR - PRESIDENTE 2008",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Revocatoria",
+    "fecha": "10/08/2008",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 123,
+    "nombre": "SEGUNDA VUELTA DE ELECCIÓN DE ASAMBLEÍSTAS POR TERRITORIO EN PANDO 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "11/04/2021",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 122,
+    "nombre": "SEGUNDA VUELTA DE ELECCIÓN DE GOBERNADORES 2021",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2021",
+    "fecha": "11/04/2021",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 90,
+    "nombre": "ELECCIÓN DE ALCALDE EN CHUQUIHUTA 2018",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elección Municipal en Chuquihuta 2018",
+    "fecha": "12/08/2018",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 17,
+    "nombre": "ELECCIONES GENERALES 2014",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2014",
+    "fecha": "12/10/2014",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 85,
+    "nombre": "ELECCIONES GENERALES 2014 EXTERIOR",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2014",
+    "fecha": "12/10/2014",
+    "niveles": [
+      "mesa",
+      "pais",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 18,
+    "nombre": "ELECCIÓN DE DIPUTADOS EN CIRCUNSCRIPCIONES ESPECIALES 2014",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2014",
+    "fecha": "12/10/2014",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 62,
+    "nombre": "ELECCIÓN DE DIPUTADOS UNINOMINALES 2014",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2014",
+    "fecha": "12/10/2014",
+    "niveles": [
+      "circunscripcion",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 30,
+    "nombre": "ELECCIÓN DE ALCALDE EN BERMEJO 2013",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elección Municipal en Bermejo 2013",
+    "fecha": "13/01/2013",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 31,
+    "nombre": "ELECCIÓN DE ALCALDES EN PUNATA Y VILLA RIVERO 2013",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales en Punata y Villa Rivero 2013",
+    "fecha": "13/01/2013",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 21,
+    "nombre": "ELECCIÓN DE CONSEJERAS Y CONSEJEROS DEL CONSEJO DE LA MAGISTRATURA 2011",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2011",
+    "fecha": "13/05/2011",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 24,
+    "nombre": "ELECCIÓN DE MAGISTRADAS DEL TRIBUNAL SUPREMO DE JUSTICIA 2011",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2011",
+    "fecha": "13/05/2011",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 20,
+    "nombre": "ELECCIÓN DE MAGISTRADAS Y MAGISTRADOS DEL TRIBUNAL AGROAMBIENTAL 2011",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2011",
+    "fecha": "13/05/2011",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 22,
+    "nombre": "ELECCIÓN DE MAGISTRADAS Y MAGISTRADOS DEL TRIBUNAL CONSTITUCIONAL PLURINACIONAL 2011",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2011",
+    "fecha": "13/05/2011",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 23,
+    "nombre": "ELECCIÓN DE MAGISTRADOS DEL TRIBUNAL SUPREMO DE JUSTICIA 2011",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2011",
+    "fecha": "13/05/2011",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 131,
+    "nombre": "CONSEJO DE LA MAGISTRATURA 2024",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2024",
+    "fecha": "15/12/2024",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 130,
+    "nombre": "TRIBUNAL AGROAMBIENTAL 2024",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2024",
+    "fecha": "15/12/2024",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 129,
+    "nombre": "TRIBUNAL CONSTITUCIONAL PLURINACIONAL 2024",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2024",
+    "fecha": "15/12/2024",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 128,
+    "nombre": "TRIBUNAL SUPREMO DE JUSTICIA HOMBRES 2024",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2024",
+    "fecha": "15/12/2024",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 127,
+    "nombre": "TRIBUNAL SUPREMO DE JUSTICIA MUJERES 2024",
+    "agrupacion": "Eleccion Judicial",
+    "proceso": "Elecciones Judiciales 2024",
+    "fecha": "15/12/2024",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 54,
+    "nombre": "ELECCIONES GENERALES 1985",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 1985",
+    "fecha": "16/06/1985",
+    "niveles": [
+      "departamento",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 63,
+    "nombre": "ELECCIONES MUNICIPALES 1985",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 1985",
+    "fecha": "16/06/1985",
+    "niveles": [
+      "departamento"
+    ]
+  },
+  {
+    "id_sub_proceso": 28,
+    "nombre": "ELECCIÓN DE ALCALDES 2012",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2012",
+    "fecha": "16/12/2012",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 29,
+    "nombre": "ELECCIÓN DE CONCEJALES 2012",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2012",
+    "fecha": "16/12/2012",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 94,
+    "nombre": "REVOCATORIA DE MANDATO DEL ALCALDE DE BOLPEBRA 2019",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Revocatoria",
+    "fecha": "17/02/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 132,
+    "nombre": "ELECCIONES GENERALES 2025",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2025",
+    "fecha": "17/08/2025",
+    "niveles": [
+      "departamento",
+      "mesa",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 133,
+    "nombre": "ELECCIONES GENERALES 2025 EXTERIOR",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2025",
+    "fecha": "17/08/2025",
+    "niveles": [
+      "pais",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 135,
+    "nombre": "ELECCIÓN DE DIPUTADOS EN CIRCUNSCRIPCIONES ESPECIALES 2025",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2025",
+    "fecha": "17/08/2025",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 134,
+    "nombre": "ELECCIÓN DE DIPUTADOS UNINOMINALES 2025",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2025",
+    "fecha": "17/08/2025",
+    "niveles": [
+      "circunscripcion",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 74,
+    "nombre": "REFERÉNDUM VINCULANTE SOBRE LA POLÍTICA ENERGÉTICA DEL PAÍS 2004 -PREGUNTA 1",
+    "agrupacion": "Referendo",
+    "proceso": "Referéndum Vinculante Sobre La Política Energética Del País 2004",
+    "fecha": "18/07/2004",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 75,
+    "nombre": "REFERÉNDUM VINCULANTE SOBRE LA POLÍTICA ENERGÉTICA DEL PAÍS 2004 -PREGUNTA 2",
+    "agrupacion": "Referendo",
+    "proceso": "Referéndum Vinculante Sobre La Política Energética Del País 2004",
+    "fecha": "18/07/2004",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 76,
+    "nombre": "REFERÉNDUM VINCULANTE SOBRE LA POLÍTICA ENERGÉTICA DEL PAÍS 2004 -PREGUNTA 3",
+    "agrupacion": "Referendo",
+    "proceso": "Referéndum Vinculante Sobre La Política Energética Del País 2004",
+    "fecha": "18/07/2004",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 77,
+    "nombre": "REFERÉNDUM VINCULANTE SOBRE LA POLÍTICA ENERGÉTICA DEL PAÍS 2004 -PREGUNTA 4",
+    "agrupacion": "Referendo",
+    "proceso": "Referéndum Vinculante Sobre La Política Energética Del País 2004",
+    "fecha": "18/07/2004",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 78,
+    "nombre": "REFERÉNDUM VINCULANTE SOBRE LA POLÍTICA ENERGÉTICA DEL PAÍS 2004 -PREGUNTA 5",
+    "agrupacion": "Referendo",
+    "proceso": "Referéndum Vinculante Sobre La Política Energética Del País 2004",
+    "fecha": "18/07/2004",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 107,
+    "nombre": "ELECCIONES GENERALES 2020",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2020",
+    "fecha": "18/10/2020",
+    "niveles": [
+      "departamento",
+      "mesa",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 108,
+    "nombre": "ELECCIONES GENERALES 2020 EXTERIOR",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2020",
+    "fecha": "18/10/2020",
+    "niveles": [
+      "pais",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 110,
+    "nombre": "ELECCIÓN DE DIPUTADOS EN CIRCUNSCRIPCIONES ESPECIALES 2020",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2020",
+    "fecha": "18/10/2020",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 109,
+    "nombre": "ELECCIÓN DE DIPUTADOS UNINOMINALES 2020",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2020",
+    "fecha": "18/10/2020",
+    "niveles": [
+      "circunscripcion",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 19,
+    "nombre": "ELECCIONES GENERALES 2005",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2005",
+    "fecha": "18/12/2005",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 80,
+    "nombre": "ELECCIÓN DE DIPUTADOS UNINOMINALES 2005",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2005",
+    "fecha": "18/12/2005",
+    "niveles": [
+      "circunscripcion",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 51,
+    "nombre": "ELECCIÓN DE PREFECTOS 2005",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2005",
+    "fecha": "18/12/2005",
+    "niveles": [
+      "departamento"
+    ]
+  },
+  {
+    "id_sub_proceso": 27,
+    "nombre": "ELECCIÓN DE ALCALDES 2011",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2011",
+    "fecha": "18/12/2011",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 136,
+    "nombre": "SEGUNDA VUELTA PARA LAS ELECCIONES GENERALES 2025",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2025",
+    "fecha": "19/10/2025",
+    "niveles": [
+      "departamento",
+      "mesa",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 137,
+    "nombre": "SEGUNDA VUELTA PARA LAS ELECCIONES GENERALES 2025 EXTERIOR",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2025",
+    "fecha": "19/10/2025",
+    "niveles": [
+      "pais",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 3,
+    "nombre": "ELECCIÓN DE GOBERNADOR EN EL BENI 2013",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2013",
+    "fecha": "20/01/2013",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 44,
+    "nombre": "REFERENDO AIOC 2015",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos AIOC",
+    "fecha": "20/09/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 35,
+    "nombre": "REFERENDO DE APROBACION DE CARTAS ORGÁNICAS MUNICIPALES 2015",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Cartas Orgánicas Municipales",
+    "fecha": "20/09/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 43,
+    "nombre": "REFERENDUM DEPARTAMENTAL 2015",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos Departamentales",
+    "fecha": "20/09/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 39,
+    "nombre": "REFERENDO ACCESO AIOC 2016",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos AIOC",
+    "fecha": "20/11/2016",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 45,
+    "nombre": "REFERENDO AIOC 2016",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos AIOC",
+    "fecha": "20/11/2016",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 36,
+    "nombre": "REFERENDO PARA LA APROBACION DE CARTAS ORGÁNICAS MUNICIPALES 2016",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Cartas Orgánicas Municipales",
+    "fecha": "20/11/2016",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 47,
+    "nombre": "REFERENDO REGIONAL 2016",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos Departamentales",
+    "fecha": "20/11/2016",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 38,
+    "nombre": "REFERENDO CONSTITUCIONAL 2016",
+    "agrupacion": "Referendo",
+    "proceso": "Referendo Constitucional 2016",
+    "fecha": "21/02/2016",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 83,
+    "nombre": "REFERENDO CONSTITUCIONAL 2016 EXTERIOR",
+    "agrupacion": "Referendo",
+    "proceso": "Referendo Constitucional 2016",
+    "fecha": "21/02/2016",
+    "niveles": [
+      "pais",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 69,
+    "nombre": "REFERENDUM CONSTITUYENTE 2009",
+    "agrupacion": "Referendo",
+    "proceso": "Referendum Constituyente 2009",
+    "fecha": "25/01/2009",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 70,
+    "nombre": "REFERENDUM DIRIMIDOR 2009",
+    "agrupacion": "Referendo",
+    "proceso": "Referendum Dirimidor 2009",
+    "fecha": "25/01/2009",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 93,
+    "nombre": "REFERENDO DE CARTAS ORGÁNICAS MUNICIPALES 2018",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Cartas Orgánicas Municipales",
+    "fecha": "25/11/2018",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 91,
+    "nombre": "APROBACIÓN DE LA CARTA ORGÁNICA MUNICIPAL DE YACUIBA 2018",
+    "agrupacion": "Referendo",
+    "proceso": "Referendos de Cartas Orgánicas Municipales",
+    "fecha": "26/08/2018",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 104,
+    "nombre": "PRIMARIAS 21F",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 103,
+    "nombre": "PRIMARIAS CC",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 100,
+    "nombre": "PRIMARIAS FPV",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 98,
+    "nombre": "PRIMARIAS MAS-IPSP",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 96,
+    "nombre": "PRIMARIAS MNR",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 102,
+    "nombre": "PRIMARIAS MTS",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 101,
+    "nombre": "PRIMARIAS PAN-BOL",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 97,
+    "nombre": "PRIMARIAS PDC",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 99,
+    "nombre": "PRIMARIAS UCS",
+    "agrupacion": "Eleccion Primarias",
+    "proceso": "Elecciones Primarias 2019",
+    "fecha": "27/01/2019",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 92,
+    "nombre": "ELECCIÓN DE ALCALDE EN COTAGAITA 2018",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elección Municipal en Cotagaita 2018",
+    "fecha": "28/10/2018",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 48,
+    "nombre": "ELECCIONES REGIONALES DEL GRAN CHACO 2015",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 32,
+    "nombre": "ELECCIÓN DE ALCALDES 2015",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 6,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS DEPARTAMENTALES POR POBLACIÓN 2015",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 7,
+    "nombre": "ELECCIÓN DE ASAMBLEÍSTAS DEPARTAMENTALES POR TERRITORIO 2015",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 33,
+    "nombre": "ELECCIÓN DE CONCEJALES 2015",
+    "agrupacion": "Eleccion Municipal",
+    "proceso": "Elecciones Municipales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 9,
+    "nombre": "ELECCIÓN DE CORREGIDORES EN EL BENI 2015",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 11,
+    "nombre": "ELECCIÓN DE EJECUTIVOS SECCIONALES DE DESARROLLO EN TARIJA 2015",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 13,
+    "nombre": "ELECCIÓN DE GOBERNADORES 2015",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 16,
+    "nombre": "ELECCIÓN DE SUBGOBERNADORES EN EL BENI 2015",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2015",
+    "fecha": "29/03/2015",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 53,
+    "nombre": "ELECCIONES GENERALES 1980",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 1980",
+    "fecha": "29/06/1980",
+    "niveles": [
+      "departamento"
+    ]
+  },
+  {
+    "id_sub_proceso": 81,
+    "nombre": "ELECCIÓN DEL PREFECTO DE CHUQUISACA 2008",
+    "agrupacion": "Eleccion Departamental",
+    "proceso": "Elecciones Departamentales 2008",
+    "fecha": "29/06/2008",
+    "niveles": [
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 138,
+    "nombre": "REFERENDO DE LIMITES ENTRE CORIPATA Y LA ASUNTA 2025 ",
+    "agrupacion": "Referendo",
+    "proceso": "Referendo Intradepartamental",
+    "fecha": "30/03/2025",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia",
+      "recinto"
+    ]
+  },
+  {
+    "id_sub_proceso": 58,
+    "nombre": "ELECCIONES GENERALES 2002",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2002",
+    "fecha": "30/06/2002",
+    "niveles": [
+      "departamento",
+      "municipio",
+      "provincia"
+    ]
+  },
+  {
+    "id_sub_proceso": 79,
+    "nombre": "ELECCIÓN DE DIPUTADOS UNINOMINALES 2002",
+    "agrupacion": "Eleccion General",
+    "proceso": "Elecciones Generales 2002",
+    "fecha": "30/06/2002",
+    "niveles": [
+      "circunscripcion",
+      "recinto"
+    ]
+  }
+]

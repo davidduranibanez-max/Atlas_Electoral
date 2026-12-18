@@ -1,0 +1,34 @@
+# Atlas Electoral de Bolivia
+
+[Explorar el mapa, los análisis y las tablas](https://davidduranibanez-max.github.io/Atlas_Electoral/)
+
+Visualización independiente de los resultados del [Atlas Electoral del Órgano Electoral Plurinacional de Bolivia](https://atlaselectoral.oep.org.bo/). La aplicación lee los archivos Parquet en el navegador con Hyparquet 1.35.2 y dibuja las geometrías locales con Leaflet 1.9.4. Las licencias de las bibliotecas están en `vendor/`.
+
+## Datos y cobertura
+
+El catálogo `datos/elecciones.json` identifica 137 subprocesos. Los 470 archivos `datos/{id_sub_proceso}-{nivel}.parquet` contienen 7.906.122 filas de resultados y totales electorales. Cada archivo conserva las doce columnas de la tabla de origen. Los códigos territoriales son cadenas con ceros iniciales. Sumar niveles o mezclar partidos y totales produce doble conteo.
+
+Los polígonos del Atlas del OEP cubren nueve departamentos y 339 municipios. Se reutiliza una cartografía de referencia para los distintos años. En las generales de 2025, San Pedro de Macha, Raqaypampa, TIM y Jatun Ayllu Yura se consultan en «Resultados sin polígono» y en Datos. Las coordenadas de recintos proceden del cruce con GeoElectoral de 2020 y 2025. La cobertura es parcial y la ubicación histórica por código es aproximada.
+
+## Lectura
+
+El mapa identifica la opción con más votos y distingue empates. Las fichas muestran participación sobre inscritos, votos válidos, blancos y nulos sobre emitidos y opciones sobre válidos. La vista Datos permite buscar por nombre o código y sumar las unidades de una región.
+
+Análisis compara hasta ocho opciones por votación. Calcula correlación de Pearson o Spearman con rangos medios en empates, desviación típica poblacional y distribución. Las mesas se comparan por votos y los otros niveles por porcentajes. Las unidades con denominador cero quedan fuera del cálculo porcentual. Un guion indica correlación indefinida.
+
+## Ejecución y actualización
+
+Sirve la raíz con un servidor HTTP local, por ejemplo `python -m http.server 8080 --bind 127.0.0.1`. GitHub Pages sirve la raíz de la rama main.
+
+Para regenerar los datos en el entorno de origen, ejecuta desde el directorio del Explorer que contiene Docker Compose, con el repositorio estático como directorio hermano y un destino nuevo en el contenedor.
+
+```bash
+docker compose exec -T explorador python - /tmp/exportacion < ../Atlas_Electoral/scripts/exportar.py
+docker compose cp explorador:/tmp/exportacion/. ../Atlas_Electoral/datos/
+```
+
+El exportador verifica recuentos y sumas por partición contra DuckDB antes de escribir el catálogo. Revisa el catálogo y retira de la publicación las particiones obsoletas si cambia la cobertura.
+
+## Registro del 17 de diciembre de 2026
+
+Se sustituyó el fondo remoto que mostraba avisos de clave por cartografía local. Se corrigieron las fichas sin datos, los cambios rápidos de filtros, la búsqueda con tildes y la adaptación a pantallas angostas. Se probaron en Chrome el mapa, la selección de recintos, las tres vistas estadísticas, la consulta por unidad y la agregación regional.
