@@ -193,6 +193,95 @@
       });
       obsFicha.observe(fichaEl, { childList: true, subtree: true });
     }
+
+    // Ventanas flotantes de bienvenida con el nombre de cada botón del riel (2 segundos, con deslizamiento)
+    const timersIntro = new WeakMap();
+
+    function nombreBotonRail(item) {
+      if (item.dataset.railTituloEl) {
+        const el = document.getElementById(item.dataset.railTituloEl);
+        if (el?.textContent?.trim()) return el.textContent.trim();
+      }
+      if (item.dataset.railTitulo) return item.dataset.railTitulo;
+      const headTitulo = item.querySelector(".rail-flyout-titulo")?.textContent?.trim();
+      if (headTitulo) return headTitulo;
+      return item.querySelector(":scope > .rail-trigger")?.getAttribute("aria-label") || "";
+    }
+
+    function ocultarIntroRail(rail) {
+      const prev = timersIntro.get(rail);
+      if (prev) {
+        clearTimeout(prev.hide);
+        clearTimeout(prev.cleanup);
+        timersIntro.delete(rail);
+      }
+      rail.querySelectorAll(".rail-intro-tag").forEach((tag) => {
+        tag.classList.remove("visible");
+        tag.classList.add("saliendo");
+        setTimeout(() => tag.remove(), 300);
+      });
+    }
+
+    function mostrarEtiquetasBienvenida(rail) {
+      if (!rail || window.innerWidth <= 760) return;
+      ocultarIntroRail(rail);
+
+      const items = [...rail.querySelectorAll(".rail-item:not(.oculto)")];
+      const tags = [];
+      items.forEach((item, idx) => {
+        const texto = nombreBotonRail(item);
+        if (!texto) return;
+        const tag = document.createElement("div");
+        tag.className = "rail-intro-tag";
+        tag.setAttribute("aria-hidden", "true");
+        tag.textContent = texto;
+        tag.style.transitionDelay = `${idx * 35}ms`;
+        item.appendChild(tag);
+        tags.push(tag);
+      });
+
+      if (!tags.length) return;
+
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          tags.forEach((tag) => tag.classList.add("visible"));
+        });
+      });
+
+      const hide = setTimeout(() => {
+        tags.forEach((tag, idx) => {
+          tag.style.transitionDelay = `${idx * 25}ms`;
+          tag.classList.remove("visible");
+          tag.classList.add("saliendo");
+        });
+        const cleanup = setTimeout(() => {
+          tags.forEach((tag) => tag.remove());
+        }, 380 + tags.length * 25);
+        timersIntro.set(rail, { hide, cleanup });
+      }, 2000);
+
+      timersIntro.set(rail, { hide, cleanup: null });
+    }
+
+    document.querySelectorAll(".filter-rail").forEach((rail) => {
+      rail.addEventListener("mouseenter", () => ocultarIntroRail(rail));
+    });
+
+    // Mostrar al entrar a la página en la vista activa
+    const railInicial = document.querySelector(".vista:not(.oculto) .filter-rail");
+    if (railInicial) {
+      setTimeout(() => mostrarEtiquetasBienvenida(railInicial), 180);
+    }
+
+    // Mostrar también al cambiar entre Mapa, Análisis y Datos
+    document.querySelectorAll(".nav-tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        requestAnimationFrame(() => {
+          const railActivo = document.querySelector(".vista:not(.oculto) .filter-rail");
+          if (railActivo) mostrarEtiquetasBienvenida(railActivo);
+        });
+      });
+    });
   }
 
   if (document.readyState === "loading") {

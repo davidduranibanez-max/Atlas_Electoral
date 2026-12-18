@@ -72,7 +72,8 @@ function poblarNiveles() {
   const e = eleccionActual();
   if (!e) return;
   const disponibles = e.niveles.filter((n) => NIVELES_DIBUJABLES.has(n));
-  opciones(selNivel, disponibles.map((n) => ({ value: n, label: ETIQUETAS_NIVEL_MAPA[n] || n })), selNivel.value);
+  const preferido = selNivel.value || (disponibles.includes("municipio") ? "municipio" : disponibles[0]);
+  opciones(selNivel, disponibles.map((n) => ({ value: n, label: ETIQUETAS_NIVEL_MAPA[n] || n })), preferido);
 
   const tieneRecintos = e.niveles.includes("recinto");
   campoBuscarRecinto.classList.toggle("oculto", !tieneRecintos);
