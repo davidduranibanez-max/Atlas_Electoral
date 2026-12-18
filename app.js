@@ -132,7 +132,7 @@ new ResizeObserver(()=>map.invalidateSize()).observe(document.getElementById("ma
 btnTema.onclick=()=>{
   const dia=document.body.dataset.tema==="noche";
   document.body.dataset.tema=dia?"dia":"noche";
-  btnTema.textContent=dia?"☀️ Día":"🌙 Noche";
+  btnTema.textContent=dia?"Modo oscuro":"Modo claro";
   btnTema.title=dia?"Cambiar a modo noche":"Cambiar a modo día";
 };
 
@@ -172,6 +172,7 @@ async function cargarTodo(seleccion) {
   const turno=++turnoMapa;
   const e=eleccionActual();
   const nivel=selNivel.value;
+  document.getElementById("titulo-mapa").textContent=e.proceso;
   limpiarBusqueda();
   map.closePopup();
   capas.clearLayers();
@@ -195,9 +196,10 @@ async function cargarTodo(seleccion) {
       const u=puntos?null:unidades.get(f.properties.cod_geografia_electoral);
       const g=ganador(u);
       if(u) vinculadas++;
-      layer.setStyle({color:"#465466",weight:nivel==="municipio"?0.65:1.1,fillColor:g?"#"+g.color:"#aab4c1",fillOpacity:puntos?0.18:0.88});
+      layer.setStyle({color:"#f6f4ed",weight:nivel==="municipio"?0.65:1.4,fillColor:g?"#"+g.color:"#aab4c1",fillOpacity:puntos?0.3:0.94});
       if(!puntos) interactivo(layer,u,f.properties.nombre,g,leyendas);
     }}).addTo(capas);
+    if(nivel==="departamento") dibujarNombres(geo,unidades);
     if(puntos) {
       const lienzo=L.canvas({padding:0.3});
       capas.addLayer(lienzo);
@@ -267,3 +269,18 @@ async function ejecutarBusqueda() {
   }
 }
 init().catch(()=>ficha.textContent="Error al cargar el catálogo. Recargá la página.");
+
+// Anclas interiores para no colocar nombres en el centro de polígonos cóncavos.
+function dibujarNombres(geo,unidades) {
+  const anclas={"01":[-20.45,-63.85],"02":[-15.3,-68.05],"03":[-17.2,-65.65],
+    "04":[-18.75,-67.65],"05":[-20.85,-66.95],"06":[-21.55,-63.95],
+    "07":[-17.05,-61.45],"08":[-14.4,-65.32],"09":[-11.38,-67.35]};
+  for(const f of geo.features) {
+    const cod=f.properties.cod_geografia_electoral;
+    const nombre=f.properties.nombre.toLocaleLowerCase("es");
+    if(!anclas[cod]) continue;
+    const marcador=L.marker(anclas[cod],{interactive:false,keyboard:false,
+      icon:L.divIcon({className:"rotulo",iconSize:[100,20],html:nombre})});
+    capas.addLayer(marcador);
+  }
+}

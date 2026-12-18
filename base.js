@@ -40,6 +40,10 @@ function nivelAtlas(id,nivel) {
 const catalogo = recurso("datos/elecciones.json").then(r => r.json()).then(lista => {
   // Abrir una elección con cobertura nacional en las tres vistas.
   const orden = e => e.id_sub_proceso === 132 ? 0 : 1;
+  for (const e of lista) {
+    e.agrupacion=e.agrupacion.replace("Eleccion ","Elección ").replace("Consituyent","Constituyente").replace("Elección Primarias","Elecciones primarias");
+    if(e.id_sub_proceso===132) e.nombre="Presidencia y Vicepresidencia";
+  }
   return lista.sort((a,b) => orden(a)-orden(b));
 });
 

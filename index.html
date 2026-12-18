@@ -6,19 +6,21 @@
 <title>Explorador Electoral Bolivia</title>
 <link rel="icon" href="data:," />
 <link rel="stylesheet" href="vendor/leaflet.css" />
-<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="style.css?v=3" />
+<link rel="stylesheet" href="editorial.css?v=3" />
 </head>
-<body data-tema="noche">
+<body data-tema="dia">
   <nav id="nav-top">
-    <div class="nav-titulo">Atlas Electoral <span>Explorador</span></div>
+    <div class="nav-titulo">Atlas Electoral <span>Bolivia</span></div>
     <button class="nav-tab activo" data-vista="mapa">Mapa</button>
     <button class="nav-tab" data-vista="analisis">Análisis</button>
     <button class="nav-tab" data-vista="datos">Datos</button>
-    <button id="btn-tema" title="Cambiar a modo día">🌙 Noche</button>
+    <button id="btn-tema" title="Cambiar a modo noche">Modo oscuro</button>
   </nav>
 
   <div id="vista-mapa" class="vista">
     <aside id="sidebar">
+      <h1 id="titulo-mapa">Resultados electorales</h1>
       <label for="sel-agrupacion">Tipo de elección</label>
       <select id="sel-agrupacion"></select>
 
@@ -35,7 +37,6 @@
       <input id="buscar-recinto" type="text" placeholder="Nombre o código del recinto…" autocomplete="off" />
       <div id="resultados-busqueda"></div>
 
-      <div id="leyenda"></div>
 
       <div id="ficha">
         <p class="hint">Hacé click en un departamento, municipio o recinto del mapa.</p>
@@ -44,6 +45,7 @@
 
     <main>
       <div id="mapa"></div>
+      <div id="leyenda"></div>
       
     </main>
   </div>
@@ -158,9 +160,9 @@
 
   <script src="vendor/leaflet.js"></script>
   <script src="vendor/reader.js"></script>
-  <script src="base.js"></script>
-  <script src="app.js"></script>
-  <script src="analisis.js"></script>
-  <script src="datos.js"></script>
+  <script src="base.js?v=3"></script>
+  <script src="app.js?v=3"></script>
+  <script src="analisis.js?v=3"></script>
+  <script src="datos.js?v=3"></script>
 </body>
 </html>
