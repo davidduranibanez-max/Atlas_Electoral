@@ -106,8 +106,60 @@ const map = L.map("mapa",{zoomSnap:0.25,minZoom:3,maxZoom:18,attributionControl:
 const bolivia = [[-22.95,-69.7],[-9.6,-57.4]];
 function encuadrar() { map.fitBounds(bolivia,{padding:[12,12],animate:false}); }
 encuadrar();
-L.control.attribution({prefix:false}).addAttribution('<a href="https://atlaselectoral.oep.org.bo/">Atlas Electoral · OEP</a>').addTo(map);
+const creditos=L.control.attribution({prefix:false}).addTo(map);
+creditos.addAttribution('<a href="https://atlaselectoral.oep.org.bo/">OEP</a>');
+const osm='<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>';
+const vector='<a href="https://openfreemap.org/">OpenFreeMap</a> © <a href="https://openmaptiles.org/">OpenMapTiles</a> · '+osm;
+let fondo;
+function fondoAlternativo() {
+  if (fondo instanceof L.TileLayer) return;
+  if (fondo && map.hasLayer(fondo)) map.removeLayer(fondo);
+  creditos.removeAttribution(vector);
+  fondo=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+    attribution:osm, className:"calles-osm",maxZoom:19
+  }).addTo(map);
+}
+function estiloBase() {
+  return "https://tiles.openfreemap.org/styles/"+(document.body.dataset.tema==="dia"?"positron":"dark");
+}
+function iniciarFondo() {
+  if (!window.maplibregl || !L.maplibreGL || !document.createElement("canvas").getContext("webgl2")) {
+    fondoAlternativo();
+    return;
+  }
+  try {
+    fondo=L.maplibreGL({style:estiloBase(),interactive:false,attributionControl:false});
+    fondo.addTo(map);
+    creditos.addAttribution(vector);
+    const gl=fondo.getMaplibreMap();
+    let errores=0;
+    gl.on("idle",()=>{errores=0;});
+    gl.on("error",ev=>{
+      if (!ev.tile || ++errores>=3) requestAnimationFrame(fondoAlternativo);
+    });
+    gl.on("webglcontextlost",()=>requestAnimationFrame(fondoAlternativo));
+  } catch {
+    fondoAlternativo();
+  }
+}
+iniciarFondo();
 const capas=L.layerGroup().addTo(map);
+let limites;
+function ajustarEscala() {
+  const zoom=map.getZoom();
+  const puntos=selNivel.value==="recinto";
+  map.getContainer().classList.toggle("detalle",zoom>=8);
+  limites?.setStyle({
+    fillOpacity:puntos?0:Math.max(0.13,Math.min(0.87,1.58-zoom*0.13)),
+    color:zoom>=8 || puntos?"#77766e":"#faf9f5",
+    weight:puntos?0.8:selNivel.value==="municipio"?0.75:1.4
+  });
+  const radio=zoom>=14?7:zoom>=10?5:3.5;
+  capas.eachLayer(capa=>{
+    if (capa instanceof L.CircleMarker && capa.getRadius()!==radio) capa.setRadius(radio);
+  });
+}
+map.on("zoomend",ajustarEscala);
 const archivos=new Map();
 function geografia(archivo) {
   if (!archivos.has(archivo)) archivos.set(archivo,recurso("geo/"+archivo).then(r=>r.json()).catch(err=>{
@@ -134,6 +186,7 @@ btnTema.onclick=()=>{
   document.body.dataset.tema=dia?"dia":"noche";
   btnTema.textContent=dia?"Modo oscuro":"Modo claro";
   btnTema.title=dia?"Cambiar a modo noche":"Cambiar a modo día";
+  fondo.getMaplibreMap?.().setStyle(estiloBase());
 };
 
 let turnoMapa=0;
@@ -176,6 +229,7 @@ async function cargarTodo(seleccion) {
   limpiarBusqueda();
   map.closePopup();
   capas.clearLayers();
+  limites=null;
   leyenda.replaceChildren();
   ficha.textContent="Cargando…";
   if(!nivel) {
@@ -192,11 +246,11 @@ async function cargarTodo(seleccion) {
     if(turno!==turnoMapa) return;
     const leyendas=new Map();
     let vinculadas=0;
-    L.geoJSON(geo,{interactive:!puntos,onEachFeature(f,layer){
+    limites=L.geoJSON(geo,{interactive:!puntos,onEachFeature(f,layer){
       const u=puntos?null:unidades.get(f.properties.cod_geografia_electoral);
       const g=ganador(u);
       if(u) vinculadas++;
-      layer.setStyle({color:"#f6f4ed",weight:nivel==="municipio"?0.65:1.4,fillColor:g?"#"+g.color:"#aab4c1",fillOpacity:puntos?0.3:0.94});
+      layer.setStyle({fill:!puntos,fillColor:g?"#"+g.color:"#aab4c1"});
       if(!puntos) interactivo(layer,u,f.properties.nombre,g,leyendas);
     }}).addTo(capas);
     if(nivel==="departamento") dibujarNombres(geo,unidades);
@@ -208,11 +262,12 @@ async function cargarTodo(seleccion) {
         if(!pos) continue;
         vinculadas++;
         const g=ganador(u);
-        const layer=L.circleMarker(pos,{renderer:lienzo,radius:4,weight:0.7,color:"#485364",fillColor:g?"#"+g.color:"#afb6c1",fillOpacity:0.9});
+        const layer=L.circleMarker(pos,{renderer:lienzo,radius:4,weight:1.2,color:"#fff",fillColor:g?"#"+g.color:"#afb6c1",fillOpacity:0.95});
         interactivo(layer,u,u.nombre,g,leyendas);
         capas.addLayer(layer);
       }
     }
+    ajustarEscala();
     dibujarLeyenda(leyendas);
     if(!puntos && vinculadas<geo.features.length) dibujarSinDatos();
     if(!puntos && vinculadas<unidades.size) {
@@ -239,10 +294,10 @@ async function cargarTodo(seleccion) {
       const pos=coords[seleccion.cod];
       ficha.innerHTML=detalleMapa(seleccion,seleccion.nombre);
       if(pos) {
-        map.setView(pos,15);
+        map.setView(pos,16,{animate:false});
         L.popup().setLatLng(pos).setContent(ficha.innerHTML).openOn(map);
       } else ficha.insertAdjacentHTML("afterbegin","<p>Recinto sin coordenadas disponibles.</p>");
-    } else encuadrar();
+    }
   } catch(error) {
     if(turno===turnoMapa) ficha.textContent="Error al cargar el mapa. Volvé a seleccionar la elección.";
     console.error(error);

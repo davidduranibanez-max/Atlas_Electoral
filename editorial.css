@@ -34,7 +34,12 @@ button,select {cursor:pointer}
 #ficha {color:var(--muted);margin-top:18px;padding:0;line-height:1.55;border:0}
 #ficha table {color:var(--text)}
 #vista-mapa main,#mapa {border-radius:16px;background:var(--papel);isolation:isolate}
-#mapa .leaflet-control-attribution {background:transparent;padding:9px 16px}
+#mapa .leaflet-control-attribution {background:var(--panel);padding:3px 7px;font-size:10px;max-width:100%}
+#mapa.detalle .rotulo {display:none}
+#mapa .calles-osm {filter:grayscale(1) contrast(.94) brightness(1.05)}
+body[data-tema="noche"] #mapa .calles-osm {filter:grayscale(1) invert(1)}
+#mapa .leaflet-bottom.leaflet-right {max-width:100%}
+#vista-mapa #leyenda {bottom:32px}
 #mapa .leaflet-control-attribution a {color:var(--muted)}
 #mapa .leaflet-bar,#mapa .leaflet-bar a {background:var(--panel)!important;color:var(--text)!important;border-radius:9px}
 #mapa .leaflet-bar {margin:16px 0 0 16px;overflow:hidden}

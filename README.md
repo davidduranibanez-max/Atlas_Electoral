@@ -6,6 +6,8 @@ Visualización independiente de los resultados del [Atlas Electoral del Órgano 
 
 ## Datos y cobertura
 
+Las calles y los topónimos se cargan por internet desde [OpenFreeMap](https://openfreemap.org/quick_start/) con los estilos Positron y Dark, MapLibre GL JS 5.24.2 y su integración con Leaflet 0.1.4. Las fuentes cartográficas son OpenMapTiles y [OpenStreetMap](https://www.openstreetmap.org/copyright). Si el navegador carece de WebGL 2 o falla el fondo vectorial, se intenta cargar la cartografía estándar de OpenStreetMap. Las calles requieren conexión. Los resultados electorales y sus geometrías se sirven desde el propio sitio.
+
 El catálogo `datos/elecciones.json` identifica 137 subprocesos. Los 470 archivos `datos/{id_sub_proceso}-{nivel}.parquet` contienen 7.906.122 filas de resultados y totales electorales. Cada archivo conserva las doce columnas de la tabla de origen. Los códigos territoriales son cadenas con ceros iniciales. Sumar niveles o mezclar partidos y totales produce doble conteo.
 
 Los polígonos del Atlas del OEP cubren nueve departamentos y 339 municipios. Se reutiliza una cartografía de referencia para los distintos años. En las generales de 2025, San Pedro de Macha, Raqaypampa, TIM y Jatun Ayllu Yura se consultan en «Resultados sin polígono» y en Datos. Las coordenadas de recintos proceden del cruce con GeoElectoral de 2020 y 2025. La cobertura es parcial y la ubicación histórica por código es aproximada.
@@ -28,6 +30,10 @@ docker compose cp explorador:/tmp/exportacion/. ../Atlas_Electoral/datos/
 ```
 
 El exportador verifica recuentos y sumas por partición contra DuckDB antes de escribir el catálogo. Revisa el catálogo y retira de la publicación las particiones obsoletas si cambia la cobertura.
+
+## Registro del 18 de diciembre de 2026
+
+Se incorporó un fondo de calles para localizar recintos, tomando como referencias el [Atlas Urbano](https://mauforonda.github.io/atlasurbano/) y el [mapa de recintos de 2025](https://datosbolivia.github.io/elecciones2025/) de Mauricio Foronda. Al acercarse, los polígonos se vuelven translúcidos y los puntos aumentan de tamaño. Los filtros conservan la zona visible. El botón de inicio recupera la vista nacional. En Chrome se comprobó la búsqueda de Don Bosco en Pampahasi, el detalle urbano, el cambio a municipios y la carga alternativa al bloquear OpenFreeMap.
 
 ## Registro del 17 de diciembre de 2026
 
