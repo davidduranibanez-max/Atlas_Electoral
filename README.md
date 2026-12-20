@@ -35,7 +35,7 @@ El exportador verifica recuentos y sumas por partición contra DuckDB antes de e
 
 En Mapa, el selector Exploración / Análisis abre la regionalización SKATER de la primera vuelta presidencial de 2025. El botón «?» junto a «Formar grupos por» explica el criterio activo, las variables y su ponderación. El perfil electoral usa los porcentajes de ocho candidaturas. El social usa 120 indicadores municipales estandarizados sin PCA y reserva los votos para describir los grupos.
 
-Los dos archivos `datos/skater-132-*.json` contienen 144 escenarios locales precalculados de 1 a 16 grupos. Se incluyen 339 de 343 municipios con polígonos y 5.253 de 5.727 recintos con coordenadas y votos válidos. La red municipal combina vértices comunes y cuatro enlaces aproximados por proximidad. Los recintos se conectan por ocho vecinos próximos y un árbol geográfico mínimo. La ficha suma votos antes de calcular porcentajes.
+Los dos archivos `datos/skater-132-*.json` contienen 144 escenarios locales precalculados de 1 a 16 grupos. Se incluyen 339 de 343 municipios con polígonos y 5.726 de 5.727 recintos con coordenadas y votos válidos. La red municipal combina vértices comunes y cuatro enlaces aproximados por proximidad. Los recintos se conectan por ocho vecinos próximos y un árbol geográfico mínimo. La ficha suma votos antes de calcular porcentajes.
 
 ## Registro del 18 de diciembre de 2026
 
