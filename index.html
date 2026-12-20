@@ -173,7 +173,16 @@
       <details id="regiones" open>
         <summary>Regiones SKATER</summary>
         <div class="rg-panel">
-          <p>Presidenciales 2025 · Primera vuelta</p>
+          <label>Elección
+            <select id="rg-eleccion">
+              <option value="2025">Presidenciales 2025 · 1ª vuelta</option>
+              <option value="2020">Presidenciales 2020</option>
+              <option value="2014">Presidenciales 2014</option>
+              <option value="2009">Presidenciales 2009</option>
+              <option value="2005">Presidenciales 2005</option>
+              <option value="2002">Generales 2002</option>
+            </select>
+          </label>
           <label>Unidad geográfica
             <select id="rg-nivel"><option value="municipio">Municipios</option><option value="recinto">Recintos electorales</option></select>
           </label>
@@ -469,7 +478,7 @@
   <script defer src="filtros-rail.js?v=8"></script>
   <script defer src="graficos.js?v=8"></script>
   <script defer src="app.js?v=8"></script>
-  <script defer src="regiones.js?v=3"></script>
+  <script defer src="regiones.js?v=4"></script>
   <script defer src="analisis.js?v=8"></script>
   <script defer src="datos.js?v=8"></script>
 </body>

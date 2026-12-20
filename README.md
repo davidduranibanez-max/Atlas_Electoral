@@ -31,6 +31,16 @@ docker compose cp explorador:/tmp/exportacion/. ../Atlas_Electoral/datos/
 
 El exportador verifica recuentos y sumas por partición contra DuckDB antes de escribir el catálogo. Revisa el catálogo y retira de la publicación las particiones obsoletas si cambia la cobertura.
 
+## Registro del 20 de diciembre de 2026 · 01:45, Bolivia
+
+Se amplió la regionalización SKATER en Mapa → Análisis con un selector de elección para 2025 (1ª vuelta), 2020, 2014, 2009, 2005 y 2002, tanto por recintos electorales como por municipios (`datos/skater-{id}-{nivel}.json`).
+
+- **2020 (`107`)**: 5.321 de 5.322 recintos (100 % de coordenadas) y 339 de 341 municipios.
+- **2014 (`17`)**: 4.271 de 4.440 recintos (96,2 % de recintos; 97,1 % de votos válidos) y 339 de 339 municipios.
+- **2009 (`82`)**: 3.673 de 4.021 recintos agregados desde mesas OEP y georreferenciados dentro de su provincia (92,2 % de votos válidos) y 335 de 335 municipios.
+- **2005 (`19`)**: 2.888 de 3.724 recintos agregados desde mesas OEP (83,1 % de votos válidos) y 327 de 327 municipios.
+- **2002 (`79` / `58`)**: 1.738 de 2.831 recintos de Diputados Uninominales (`79`, única capa 2002 con recintos en el OEP, georreferenciados por nombre único) y 314 de 314 municipios presidenciales (`58`).
+
 ## Registro del 20 de diciembre de 2026 · 00:57, Bolivia
 
 En Mapa, el selector Exploración / Análisis abre la regionalización SKATER de la primera vuelta presidencial de 2025. El botón «?» junto a «Formar grupos por» explica el criterio activo, las variables y su ponderación. El perfil electoral usa los porcentajes de ocho candidaturas. El social usa 120 indicadores municipales estandarizados sin PCA y reserva los votos para describir los grupos.
