@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="vendor/leaflet.css" />
 <link rel="stylesheet" href="vendor/maplibre-gl.css" />
 <link rel="stylesheet" href="style.css?v=8" />
+<link rel="stylesheet" href="regiones.css?v=2" />
 </head>
 <body data-tema="dia">
   <header id="nav-top">
@@ -165,6 +166,36 @@
     </aside>
 
     <main id="main-mapa">
+      <div id="modo-geo" role="group" aria-label="Geografía">
+        <button type="button" aria-pressed="true">Exploración</button>
+        <button type="button" aria-pressed="false">Análisis</button>
+      </div>
+      <details id="regiones" open>
+        <summary>Regiones SKATER</summary>
+        <div class="rg-panel">
+          <p>Presidenciales 2025 · Primera vuelta</p>
+          <label>Unidad geográfica
+            <select id="rg-nivel"><option value="municipio">Municipios</option><option value="recinto">Recintos electorales</option></select>
+          </label>
+          <div class="rg-criterio">
+            <label for="rg-perfil">Formar grupos por</label>
+            <button type="button" id="rg-ayuda" aria-label="¿Qué variables se comparan?" aria-expanded="false" aria-controls="rg-explicacion">?</button>
+          </div>
+          <select id="rg-perfil"><option value="voto">Voto por candidatura</option><option value="social">Perfil social · 120 indicadores</option></select>
+          <div id="rg-explicacion" hidden>
+            <p id="rg-variables"></p>
+            <p>Cuanto menor es la distancia euclídea entre dos perfiles, más se parecen. SKATER agrupa unidades conectadas en la red de vecindad y busca reducir las diferencias dentro de cada grupo.</p>
+          </div>
+          <label>Grupos <output id="rg-k">6</output>
+            <input type="range" min="1" max="16" value="6" id="rg-cortes">
+          </label>
+          <label>Mínimo de unidades por grupo<select id="rg-min"></select></label>
+          <p id="rg-info" role="status"></p>
+          <div id="rg-lista" aria-label="Resaltar grupo"></div>
+          <div id="rg-detalle"></div>
+          <details><summary>Cómo se agrupan</summary><p id="rg-metodo"></p></details>
+        </div>
+      </details>
       <div id="mapa-progreso" class="barra-progreso oculto" aria-hidden="true"></div>
       <div class="mapa-contexto-flotante">
         <p class="eyebrow" id="mapa-eyebrow">Elección General</p>
@@ -436,6 +467,7 @@
   <script defer src="filtros-rail.js?v=8"></script>
   <script defer src="graficos.js?v=8"></script>
   <script defer src="app.js?v=8"></script>
+  <script defer src="regiones.js?v=2"></script>
   <script defer src="analisis.js?v=8"></script>
   <script defer src="datos.js?v=8"></script>
 </body>

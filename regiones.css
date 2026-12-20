@@ -1,0 +1,86 @@
+#modo-geo, #regiones {
+  position: absolute;
+  z-index: 800;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: var(--sombra-elevada);
+  border-radius: 12px;
+  font-size: 13px;
+}
+#modo-geo {
+  top: 11px;
+  left: 54px;
+  padding: 4px;
+  display: flex;
+}
+#modo-geo button, #rg-lista button {
+  color: var(--text-secondary);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+#modo-geo [aria-pressed=true] { background: #1d5d66; color: white; }
+#regiones {
+  display: none;
+  right: 12px;
+  top: 12px;
+  width: min(300px, 100% - 24px);
+  overflow: auto;
+  max-height: calc(100% - 44px);
+  overscroll-behavior: contain;
+}
+#vista-mapa.regional #regiones { display: block; }
+#vista-mapa.regional :is(#sidebar, #leyenda, .mapa-contexto-flotante) { display: none; }
+#regiones summary { cursor: pointer; color: var(--accent); }
+#regiones > summary {
+  font: 500 23px var(--font-serif);
+  padding: 16px 16px 10px;
+}
+.rg-panel { padding: 0 16px 16px; }
+.rg-panel p { font-size: 12px; line-height: 1.5; color: var(--muted); margin: 0 0 10px; }
+.rg-panel label { display: block; margin: 12px 0; font-size: 12px; font-weight: 600; }
+.rg-panel select, .rg-panel input { width: 100%; margin: 5px 0 0; accent-color: var(--accent); }
+.rg-panel select {
+  border: 1px solid var(--border-strong);
+  border-radius: 7px;
+  padding: 8px;
+  background: var(--bg);
+  font: 400 13px var(--font-sans);
+  color: var(--text);
+}
+.rg-criterio { display: flex; align-items: center; gap: 3px; }
+.rg-criterio label { margin: 0; }
+#rg-ayuda {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+  font: 600 11px var(--font-sans);
+  position: relative;
+}
+#rg-ayuda::before { content: ""; position: absolute; inset: 4px; border: 1px solid; border-radius: 50%; }
+#rg-ayuda:hover, #rg-ayuda[aria-expanded=true] { color: var(--accent); }
+#rg-explicacion { margin-top: 8px; background: var(--accent-soft); border-radius: 7px; padding: 10px; }
+#rg-explicacion p { color: var(--text-secondary); }
+#rg-explicacion p:last-child { margin: 0; }
+#rg-k { float: right; color: var(--accent); font-size: 16px; }
+#rg-lista { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
+#rg-lista button { display: flex; gap: 6px; align-items: center; font-size: 12px; padding: 6px; }
+#rg-lista button:hover, #rg-lista [aria-pressed=true] { background: var(--accent-soft); }
+#rg-lista span { width: 12px; height: 12px; border-radius: 3px; }
+#rg-lista b { margin-left: auto; }
+#rg-detalle { border-top: 1px solid var(--border); margin: 12px 0; padding-top: 10px; }
+#rg-detalle div { display: flex; justify-content: space-between; margin: 5px 0; font-variant-numeric: tabular-nums; }
+#rg-metodo { margin-top: 8px; }
+@media (max-width: 860px) {
+  #main-mapa .mapa-contexto-flotante { top: 62px; max-width: calc(100% - 68px); }
+  #regiones { bottom: 22px; top: auto; max-height: 47%; }
+  #main-mapa #leyenda { max-height: 32%; }
+}
