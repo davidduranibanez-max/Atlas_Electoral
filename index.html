@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="vendor/leaflet.css" />
 <link rel="stylesheet" href="vendor/maplibre-gl.css" />
 <link rel="stylesheet" href="style.css?v=8" />
-<link rel="stylesheet" href="regiones.css?v=2" />
+<link rel="stylesheet" href="regiones.css?v=3" />
 </head>
 <body data-tema="dia">
   <header id="nav-top">
@@ -179,10 +179,12 @@
           </label>
           <div class="rg-criterio">
             <label for="rg-perfil">Formar grupos por</label>
-            <button type="button" id="rg-ayuda" aria-label="¿Qué variables se comparan?" aria-expanded="false" aria-controls="rg-explicacion">?</button>
+            <button type="button" id="rg-ayuda" aria-label="¿Qué variables se comparan?" popovertarget="rg-explicacion">?</button>
           </div>
           <select id="rg-perfil"><option value="voto">Voto por candidatura</option><option value="social">Perfil social · 120 indicadores</option></select>
-          <div id="rg-explicacion" hidden>
+          <div id="rg-explicacion" popover="auto" role="dialog" aria-labelledby="rg-pregunta">
+            <button type="button" aria-label="Cerrar explicación" popovertarget="rg-explicacion" popovertargetaction="hide">×</button>
+            <strong id="rg-pregunta">¿Qué variables se comparan?</strong>
             <p id="rg-variables"></p>
             <p>Cuanto menor es la distancia euclídea entre dos perfiles, más se parecen. SKATER agrupa unidades conectadas en la red de vecindad y busca reducir las diferencias dentro de cada grupo.</p>
           </div>
@@ -467,7 +469,7 @@
   <script defer src="filtros-rail.js?v=8"></script>
   <script defer src="graficos.js?v=8"></script>
   <script defer src="app.js?v=8"></script>
-  <script defer src="regiones.js?v=2"></script>
+  <script defer src="regiones.js?v=3"></script>
   <script defer src="analisis.js?v=8"></script>
   <script defer src="datos.js?v=8"></script>
 </body>

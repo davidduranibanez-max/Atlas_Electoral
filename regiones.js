@@ -6,10 +6,18 @@
   const perfil = elemento("perfil");
   const ayuda = elemento("ayuda");
   const explicacion = elemento("explicacion");
-  ayuda.onclick = () => {
-    explicacion.hidden = !explicacion.hidden;
-    ayuda.setAttribute("aria-expanded", String(!explicacion.hidden));
-  };
+  function ubicarAyuda() {
+    if (!explicacion.matches(":popover-open")) return;
+    const boton = ayuda.getBoundingClientRect();
+    const panel = document.getElementById("regiones").getBoundingClientRect();
+    const izquierda = panel.left - explicacion.offsetWidth - 12;
+    const arriba = izquierda >= 12 ? boton.top - 16 : boton.top - explicacion.offsetHeight - 8;
+    explicacion.style.left = Math.max(12, izquierda) + "px";
+    explicacion.style.top = Math.max(12, Math.min(arriba, innerHeight - explicacion.offsetHeight - 12)) + "px";
+  }
+  explicacion.addEventListener("toggle", ubicarAyuda);
+  window.addEventListener("resize", ubicarAyuda);
+  document.getElementById("regiones").addEventListener("scroll", ubicarAyuda);
 
   function explicarPerfil() {
     const unidad = nivel.value === "recinto" ? "recinto" : "municipio";
