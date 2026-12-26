@@ -395,6 +395,7 @@ async function iniciarDatosSiFalta(contexto) {
       dtNivel.addEventListener("change", alCambiarFiltroDt);
       dtBuscar.addEventListener("input", () => {
         turnoDt++;
+        limpiarResultadoDt();
         dtResultados.replaceChildren();
       });
       dtBuscar.addEventListener("input", debounceDt(buscarUnidadesDt, 220));

@@ -565,7 +565,7 @@ async function ejecutarBusqueda() {
       cargarTodo(u);
     });
   } catch {
-    if (turno === turnoMapa) {
+    if (turno === turnoMapa && texto === inputBuscar.value) {
       resultadosBusqueda.innerHTML = '<div class="resultado-vacio">No se pudieron cargar los recintos.</div>';
     }
   }

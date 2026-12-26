@@ -31,6 +31,12 @@ docker compose cp explorador:/tmp/exportacion/. ../Atlas_Electoral/datos/
 
 El exportador verifica recuentos y sumas por partición contra DuckDB antes de escribir el catálogo. Revisa el catálogo y retira de la publicación las particiones obsoletas si cambia la cobertura.
 
+## Registro del 25 de diciembre de 2026 · 21:30, Bolivia
+
+Al cambiar los filtros, Análisis descarta la muestra anterior para que un cambio de tema durante el cálculo o después de un error no la muestre con etiquetas nuevas. En Datos, iniciar una búsqueda limpia la tabla, el indicador de carga y la descarga anterior. El mapa descarta los errores de búsquedas que ya cambiaron. La ayuda de SKATER espera las candidaturas de la elección seleccionada y comunica los fallos de carga.
+
+En Chrome local se probaron cambios de tema, búsqueda de Potosí, descarga CSV, errores simulados, reintento y ayuda del perfil social. Los totales de votos válidos con un solo grupo se mantuvieron en las seis elecciones por municipio y por recinto.
+
 ## Registro del 20 de diciembre de 2026 · 01:45, Bolivia
 
 Se amplió la regionalización SKATER en Mapa → Análisis con un selector de elección para 2025 (1ª vuelta), 2020, 2014, 2009, 2005 y 2002, tanto por recintos electorales como por municipios (`datos/skater-{id}-{nivel}.json`).

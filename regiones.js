@@ -50,6 +50,10 @@
   }
 
   function explicarPerfil() {
+    if (!datos) {
+      elemento("variables").textContent = info.textContent;
+      return;
+    }
     const puntos = nivel.value === "recinto";
     const unidad = puntos ? "recinto" : "municipio";
     const cfg = ELECCIONES[eleccion.value];
@@ -229,6 +233,7 @@
       red.clearLayers();
       datos = null;
       info.textContent = "Error al cargar los grupos. Volvé a elegir la unidad.";
+      explicarPerfil();
       console.error(error);
     }
   }

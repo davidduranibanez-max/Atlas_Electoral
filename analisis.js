@@ -151,6 +151,7 @@ async function cargarRegiones() {
     await poblarRegionAn();
   } catch (error) {
     if (revision === revisionRegion) {
+      anInfo.textContent = "Regiones no disponibles";
       anContenido.innerHTML = '<div class="cgpt-chart-card"><p class="hint">No se pudieron cargar las regiones. Volvé a seleccionar el espacio.</p></div>';
     }
     console.error(error);
@@ -159,6 +160,7 @@ async function cargarRegiones() {
 
 async function poblarRegionAn() {
   revisionAn++;
+  ultimaRespuestaAn = null;
   const revision = ++revisionRegion;
   const regionPrevia = anRegion.value;
   anInfo.textContent = "Actualizando muestra…";
@@ -274,6 +276,7 @@ function actualizarInfoAn(unidades) {
 
 async function cargarAnalisis() {
   const revision = ++revisionAn;
+  ultimaRespuestaAn = null;
   const e = eleccionAnActual();
   if (!e || !unidadAn) {
     anContenido.innerHTML = unidadAn
@@ -289,6 +292,7 @@ async function cargarAnalisis() {
   }
 
   anContenido.innerHTML = '<div class="cgpt-chart-card"><div class="estado-carga"><span class="spinner"></span><span>Calculando estadísticas…</span></div></div>';
+  anInfo.textContent = "Actualizando muestra…";
   try {
     const datos = await estadisticas(e, tipoAn, unidadAn, regionNivelAn, anRegion.value, baseAn, metodoAn);
     if (revision !== revisionAn) return;
@@ -296,6 +300,8 @@ async function cargarAnalisis() {
     renderizarAnalisisActual();
   } catch (error) {
     if (revision === revisionAn) {
+      ultimaRespuestaAn = null;
+      anInfo.textContent = "Cálculo no disponible";
       anContenido.innerHTML = '<div class="cgpt-chart-card"><p class="hint">No se pudo completar el cálculo. Volvé a intentar.</p></div>';
     }
     console.error(error);
